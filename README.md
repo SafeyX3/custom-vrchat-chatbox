@@ -3,7 +3,7 @@
 you will need some packages in your pip, so either do `pip install -r requirements.txt` or run this command
 
 ```bash
-pip install commentjson GPUtil keyboard lrclibapi pillow psutil pykakasi pylrc python-dotenv python-osc PyYAML requests speedtest-cli spotipy syncedlyrics tinyoscquery
+pip install GPUtil keyboard lrclibapi psutil pykakasi pylrc python-dotenv python-osc PyYAML requests speedtest-cli spotipy syncedlyrics "git+https://github.com/cyberkitsune/tinyoscquery.git"
 ```
 
 ---
