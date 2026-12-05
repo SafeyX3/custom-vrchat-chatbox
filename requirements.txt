@@ -1,7 +1,6 @@
 GPUtil
 keyboard
 lrclibapi
-pillow
 psutil
 pykakasi
 pylrc
