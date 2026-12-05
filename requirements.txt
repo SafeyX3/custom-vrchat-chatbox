@@ -11,4 +11,4 @@ requests
 speedtest-cli
 spotipy
 syncedlyrics
-"git+https://github.com/cyberkitsune/tinyoscquery.git"
+git+https://github.com/cyberkitsune/tinyoscquery.git
