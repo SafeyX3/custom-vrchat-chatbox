@@ -45,4 +45,6 @@ also if you want anything else easily configurable lmk i can edit my code
 
 also if youre wondeirng about inconsistent commenting i just place them randomly when i feel like it (rarely) so
 
+ALSO theres some stuff here that can toggle stuff in vrchat when music is playing (for example, i have it toggle my headphones!!!), if you want to know how to set this up in unity u can message me or something
+
 credits to [lrclib](https://lrclib.net/), [lrcred](https://lrc.red/), [lrcmux](https://lrcmux.dev/), and [megalobiz](https://megalobiz.com/) for the lyrics
