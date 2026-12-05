@@ -32,7 +32,6 @@ from spotipy.oauth2 import SpotifyOAuth
 import os
 from dotenv import load_dotenv
 import json
-import commentjson
 import keyboard
 from datetime import datetime, timedelta
 import socket
