@@ -1,0 +1,14 @@
+python-osc
+spotipy
+python-dotenv
+commentjson
+keyboard
+requests
+GPUtil
+psutil
+PyYAML
+speedtest-cli
+lrclibapi
+pylrc
+universal-startfile
+pillow

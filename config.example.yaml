@@ -1,0 +1,106 @@
+# prints debug message into console
+DEBUG: true
+
+# stuff u can put in TEMPLATES
+# general:    {messages} {afk}
+# music:      {spotify} {lyrics}
+# system:     {cpu} {gpu} {memory} {battery} (quest battery)
+# network:    {download} {upload}
+# weather:    {weather}
+# date/time:  {time} {day_name} {day} {month} {year}
+# uptime:     {uptime} (like 1d, 2h, 3m)
+#             {uptime_days} {uptime_hours} {uptime_minutes} {uptime_seconds}
+# countdown:  {countdown_days} {countdown_hours} {countdown_minutes} {countdown_seconds}
+
+# every template, the script will swap to templates (pages) automatically after seconds specified below
+TEMPLATES:
+    - |
+        {messages}
+        {spotify}
+        {lyrics}
+        {time}
+        Birthday is in {countdown_days} days!
+
+    # - |
+    #     {messages}
+    #     {gpu}
+    #     {cpu}
+    #     {memory}
+
+ITERATIONS_FOR_PAGE_CHANGE: 15
+
+# format: MM/DD/YYYY hh:mm:ss
+# or MM/DD/YYYY hh:mm
+# can use 12-hour or 24-hour times (for 12 hour, specify am or pm)
+COUNTDOWN_DATE: "06/09/2067 4:20am"
+
+AFK_MESSAGE: "afk!"
+
+# the user agent that will be used for lyrics requests, i recommend doing something like this
+USER_AGENT: "vrchat-chatbox-yourusername/0.1.0 (https://your.awesome.website.org, youremail@gmail.com)"
+
+# {default} to keep the default, or you can format it your own with these
+# {temp}, {feels_like}, {description}, {description_lowercase}, {humidity}, {wind_speed}
+# degrees symbol for easy use :3 °
+WEATHER_TEMPLATE: |
+    {temp}°F | feels {feels_like}°F | {description_lowercase} | hum: {humidity}% | wind {wind_speed}mph
+
+UPDATE_WEATHER_EVERY: 10 # minutes
+UPDATE_DOWNLOAD_UPLOAD_SPEED_EVERY: 10 # minutes
+# ACTIVE_INFOS: [time, messages, cpu]
+# ACTIVE_INFOS: [battery, cpu, gpu, memory]
+
+# e.g. □ = empty, ■ = filled
+# ■■■■■■□□□□ 60% through the song
+PROGRESS_FILLED_CHARACTER: "■"
+PROGRESS_EMPTY_CHARACTER: "□"
+# e.g. this is the heart one i like
+# PROGRESS_FILLED_CHARACTER: "♥"
+# PROGRESS_EMPTY_CHARACTER: "🤍"
+USE_PROGRESS_BAR: false
+
+# how many characters are used to make the progress bar
+BAR_LENGTH: 8
+
+# brackets that go for the song time
+# so like e.g. 「0:12/3:45」 (looks different in vrc probably)
+SONG_BRACKETS:
+    OPEN: "「"
+    CLOSED: "」"
+
+    # OPEN: ""
+    # CLOSED: ""
+
+# little icons next to song
+# e.g. 🦭 King of Carrot Flowers Pts. 2 & 3 - Neutral Milk Hotel 🦭
+LITTLE_ICON_IN_SONG_NAME: "🦭"
+
+# whether or not to romajify japanese lyrics
+# would turn something like ごめんなさい into gomenn nasai
+ROMAJIFY_LYRICS: true
+
+# i use 5 personally
+ITERATIONS_FOR_MESSAGE_CHANGE: 5
+MESSAGES:
+    - "this is message ONE YAY"
+    - "this is message two"
+    - "this is message three"
+    - "this is message four :3"
+    - "this is the final message!!!"
+
+# cool invisible background from magic chatbox
+INVISIBLE_BACKGROUND: true
+
+# youre gonna wanna change this based on what info you wanna show
+# this is how many characters can show in a song name before it starts scrolling
+# so for example, if you are listening to 'King of Carrot Flowers Pts. 2 & 3', that song title has 33 characters
+# if this number is 20, it will look like this over two iterations
+# King of Carrot Flowe...
+# ...rs Pts. 2 & 3
+# if the song has more than 2 * this number, it will look like this instead (in this example, MAX_SONG_CHARS = 30)
+# e.g. the song is this (92 characters): (Joe Gets Kicked Out of School for Using) Drugs With Friends (But Says This Isn't a Problem)
+# (Joe Gets Kicked Out of School...
+# ... for Using) Drugs With Friends...
+# ... (But Says This Isn't a Proble...
+# ...m)
+MAX_SONG_CHARS: 20

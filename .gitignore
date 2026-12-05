@@ -1,0 +1,8 @@
+*
+
+!.gitignore
+!README.md
+!main.py
+!requirements.txt
+!config.example.yaml
+!.env.example
